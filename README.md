@@ -1,2 +1,2 @@
 # MatchMove-Studio-3D
-Este proyecto es hispano es un proyecto de camera tracking aplicaciones 3d en si mayoría está programado por IA pero funciona bien cosas recomendables es subir los puntos de tracking 
+Este proyecto es hispano es un proyecto de camera tracking aplicaciones 3d en si mayoría está programado por IA pero funciona bien cosas recomendables es subir los puntos de tracking si veo que recibe un poco de apoyo lanzare mejores updates y talvez lo optimice el proyecto originalmente está echo para móvil prisma 3d legacy pero supongo que en otras aplicaciones 3d podrá funcionar sin problemas subiré los archivos del proyecto enteros solo si alguien les hace falta
